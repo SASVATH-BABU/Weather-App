@@ -36,7 +36,7 @@ A simple Python Weather App that fetches **live weather information** using **We
 
 ---
 
-## 📦 Installation & Setup
+## 🚀 Getting Started
 
 ### 1. Clone the repository
 
@@ -132,17 +132,6 @@ Weather-App/
 ## 👨‍💻 Author
 
 **Sasvath Babu**
-
----
-
-## ⭐ Future Improvements
-
-- 5-day weather forecast
-- Graphical User Interface (GUI)
-- Weather icons
-- Save search history
-- Favorite cities
-- Dark mode interface
 
 ---
 
