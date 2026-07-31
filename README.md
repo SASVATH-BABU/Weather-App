@@ -41,7 +41,7 @@ A simple Python Weather App that fetches **live weather information** using **We
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Weather-App.git
+git clone https://github.com/SASVATH-BABU/Weather-App.git
 cd Weather-App
 ```
 
@@ -119,13 +119,13 @@ PM10            : 18.4
 Weather-App/
 │
 ├── main.py
-├── .env
 ├── .gitignore
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .env (create this yourself)
 ```
 
-> **Note:** The `.env` file is **not included** in this repository because it contains your personal API key.
+> **Note:** The `.env` file is **not included** in this repository because it contains your personal API key. Create your own `.env` file and add your WeatherAPI key before running the project.
 
 ---
 
