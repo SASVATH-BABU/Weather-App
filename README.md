@@ -1,6 +1,6 @@
 # 🌦 Weather App
 
-A simple Python Weather App that fetches **live weather information** using the **WeatherAPI**. Users can search for any city in the world and view detailed weather information in the terminal.
+A simple Python Weather App that fetches **live weather information** using **WeatherAPI**. Users can search for any city in the world and view detailed weather information directly in the terminal.
 
 ---
 
@@ -30,36 +30,42 @@ A simple Python Weather App that fetches **live weather information** using the 
 ## 🛠 Technologies Used
 
 - Python 3
-- Requests Library
+- Requests
+- Python Dotenv
 - WeatherAPI
 
 ---
 
-## 📦 Installation
+## 📦 Installation & Setup
 
-1. Clone this repository
-
-```bash
-git clone https://github.com/your-username/weather-app.git
-```
-
-2. Install the required library
+### 1. Clone the repository
 
 ```bash
-pip install requests
+git clone https://github.com/your-username/Weather-App.git
+cd Weather-App
 ```
 
-3. Get a free API key from WeatherAPI.
+### 2. Install the required dependencies
 
-4. Open `main.py` and replace:
-
-```python
-API_KEY = "YOUR_WEATHERAPI_KEY"
+```bash
+python -m pip install -r requirements.txt
 ```
 
-with your own API key.
+### 3. Create a `.env` file
 
-5. Run the program
+Create a file named **`.env`** in the project folder.
+
+Add the following:
+
+```env
+API_KEY=YOUR_WEATHERAPI_KEY
+```
+
+### 4. Get a free WeatherAPI key
+
+Create a free account on **WeatherAPI** and copy your API key into the `.env` file.
+
+### 5. Run the application
 
 ```bash
 python main.py
@@ -69,7 +75,7 @@ python main.py
 
 ## 📸 Example Output
 
-```
+```text
 =======================================================
               🌦 WEATHER REPORT 🌦
 =======================================================
@@ -109,13 +115,17 @@ PM10            : 18.4
 
 ## 📂 Project Structure
 
-```
+```text
 Weather-App/
 │
 ├── main.py
-├── README.md
-└── requirements.txt
+├── .env
+├── .gitignore
+├── requirements.txt
+└── README.md
 ```
+
+> **Note:** The `.env` file is **not included** in this repository because it contains your personal API key.
 
 ---
 
@@ -136,4 +146,4 @@ Weather-App/
 
 ---
 
-If you like this project, consider giving it a ⭐ on GitHub!
+If you found this project helpful, consider giving it a ⭐ on GitHub!
